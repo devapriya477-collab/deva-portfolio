@@ -1,0 +1,283 @@
+.{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background: #101828;
+    color: white;
+    line-gap-override: 20%;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 25px;
+    background: #031f42;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #8665d3;
+    border-radius: 10px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    background: #8b5cf6;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-size: 18px;
+    transition: 0.3s;
+    margin: 5px;
+    display: inline-block;
+}
+
+nav a i {
+    margin-right: 8px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    background: #6D28D9;
+    transform: translateY(-3px);
+}
+
+/* .image {
+    padding: 6px 4px;
+} */
+
+section {
+    padding: 40px;
+    margin: 30px;
+    min-height: 220px;
+    font-size: larger;
+    color: #8665d3;
+    background: #031f42;
+    border-radius: 15px;
+}
+
+#home {
+    text-align: center;
+    color: #6D28D9;
+    gap: 30%;
+    
+}
+
+.Profile-img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    border: 3px solid #8b5cf6;
+    padding-top: 0;
+    margin: 20px auto;
+}
+a button {
+    background: #8b5cf6;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+a button:hover {
+    background: #1e40af;
+}
+
+h1 {
+    font-size: 42px;
+    color: #a78bfa;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #6D28D9;
+}
+
+button {
+    padding: 12px 25px;
+    background: #8b5cf6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.about {
+    color: white;
+}
+
+/* Skills Section */
+
+#Skills {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#Skills h2 {
+    color: white;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.skill-card {
+    background: white;
+    color: #2563eb;
+    padding: 18px 25px;
+    width: 150px;
+    border-radius: 12px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    background: #dbeafe;
+}
+
+/* Certificates Section */
+
+#Certificates {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#Certificates h2 {
+    color: white;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.certificate-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.certificate-card {
+    background: white;
+    color: #2563eb;
+    padding: 20px;
+    width: 180px;
+    border-radius: 12px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.certificate-card:hover {
+    transform: translateY(-5px);
+    background: #dbeafe;
+}
+
+.Intership {
+    color: aliceblue;
+    font-size: large;
+}
+/* Internship Section */
+#Internship {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#Internship h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #2563eb;
+}
+
+/* Internship Card */
+.Internship-card {
+    max-width: 600px;
+    margin: auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.Internship-card h3 {
+    color: #1e40af;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.Internship-card h4 {
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.Internship-card p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.Internship-card ul {
+    padding-left: 20px;
+}
+
+.Internship-card li {
+    color: #333;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+    
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav {
+        gap: 8px;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+
+    section {
+        padding: 25px 15px;
+        margin: 15px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .Profile img {
+        width: 100px;
+        height: 100px;
+    }
+} 
